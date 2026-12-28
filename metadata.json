@@ -1,0 +1,6 @@
+{
+  "name": "Aljuva – Automobilių aptarnavimo centras",
+  "description": "UAB „Aljuva“ automobilių aptarnavimo centro Ukmergėje atnaujinimo demonstracija su interaktyvia 3D vizualizacija, paslaugų katalogu ir užklausų forma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

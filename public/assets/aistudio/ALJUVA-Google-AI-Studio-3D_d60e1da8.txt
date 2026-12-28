@@ -1,0 +1,128 @@
+ALJUVA | GOOGLE AI STUDIO SVETAINĖS KŪRIMO PROMPTAS SU 3D
+
+Sukurk profesionalią, išbaigtą UAB „Aljuva“ automobilių aptarnavimo centro Ukmergėje svetainę. Sukurk patį veikiantį React projektą su visais failais ir peržiūra. Tai esamos aljuva.lt svetainės atnaujinimo demonstracija, kuri bus suderinta su savininku. Projektą vėliau publikuosiu per GitHub ir Cloudflare Workers atskiru demonstraciniu adresu. Visa klientui matoma sąsaja turi būti taisyklinga lietuvių kalba.
+
+1. ĮMONĖ IR KONTAKTAI
+Prekės ženklas – Aljuva
+Juridinis pavadinimas – UAB „Aljuva“
+Adresas – Kauno g. 49A, LT-20118 Ukmergė
+Bendroji informacija / administracija – +370 618 08300, info@aljuva.lt
+Autoservisas – +370 618 24600, +370 618 20770, donatas@aljuva.lt
+Parduotuvė – +370 618 18060, parduotuve@aljuva.lt
+Automobilių nuoma – +370 612 96446, regina@aljuva.lt
+Techninė pagalba kelyje – +370 614 66400, info@aljuva.lt
+Darbo laikas – I–V 8.00–18.00, VI 8.00–14.00, VII nedirbame. Techninė pagalba kelyje esamoje svetainėje nurodyta kaip 24/7. Šį darbo laiką priskirk tik pagalbai kelyje.
+Įmonės kodas – 182943831
+PVM mokėtojo kodas – LT829438314
+Esama svetainė – https://aljuva.lt/
+Kontaktai – https://aljuva.lt/kontaktai.html
+Nuoma – https://aljuva.lt/automobiliu-nuoma.html
+Užsakovo pateiktas įvertinimas – 4,5 iš 5, 373 atsiliepimai. Skaičius laikyk redaguojamais ir prieš viešinimą patvirtink jų šaltinį bei aktualumą.
+Visus keičiamus duomenis laikyk src/data/businessData.ts. Kontaktus, darbo laiką ir paslaugas prieš realų viešinimą turi patvirtinti savininkas. Nekurk išgalvotų kainų, garantijų, sertifikatų ar darbuotojų vardų.
+
+2. DIZAINO KRYPTIS
+Sukurk individualų, solidų automobilių aptarnavimo centro įvaizdį. Spalvos – tamsus grafitas #151A20, plieno pilka #DCE3EA, balta #FFFFFF ir ryškus oranžinis #F39A28 akcentas. Spalvas valdyk CSS kintamaisiais. Pasirūpink geru teksto kontrastu.
+Tamsus, kinematografiškas pirmasis ekranas, profesionali autoserviso fotografija, originali 3D scena ir aiški tipografija. Toliau – erdvios šviesios sekcijos su tvarkingais paslaugų blokais.
+Naudok subtilias animacijas, aiškius ikonų ženklus, dideles antraštes ir šriftus su lietuviškomis raidėmis. Venk perteklinio neoninio švytėjimo ir šabloninių kortelių pasikartojimo.
+Sukurk originalų ALJUVA žodinį logotipą su geometriniu A arba rato ir techninių linijų ženklu. Tą patį SVG naudok antraštėje, poraštėje ir public/favicon.svg. Tai demonstracinis logotipas, pakeičiamas tikruoju.
+
+3. PAGRINDINIS EKRANAS
+Navigacija – Pradžia, Autoservisas, Kitos paslaugos, Nuoma, Apie mus, Kontaktai. Išryškink mygtuką „Registruotis remontui“.
+H1 – „Automobilių aptarnavimo centras Ukmergėje“.
+Paantraštė – „Automobilių remontas, priežiūra, dalys ir techninė pagalba kelyje“.
+Pagrindiniai mygtukai „Registruotis remontui“ ir „Skambinti autoservisui“ (tel:+37061824600).
+Atskiras aiškiai matomas pagalbos kelyje mygtukas „Pagalba kelyje 24/7“ (tel:+37061466400). Jis turi būti greitai pasiekiamas telefone ir neturi painiotis su bendruoju numeriu.
+Įvertinimo bloką rodyk tik kaip užsakovo pateiktą demonstracinę informaciją. Viešai įjunk patvirtinus. Nuorodai į atsiliepimus naudok tik tikrą pateiktą Google profilio URL.
+
+4. AUTOSERVISO PASLAUGOS
+Pagal esamą svetainę sukurk redaguojamą paslaugų katalogą
+- Ratų ir padangų remontas bei priežiūra
+- Kondicionierių patikra, pildymas ir remontas
+- Alyvos ir filtrų keitimas
+- Važiuoklės patikra ir remontas
+- Stabdžių sistemos patikra ir remontas
+- Elektroninių sistemų remontas
+- Variklio techninė priežiūra
+- Transmisijos remontas
+- Aušinimo sistemos remontas
+- Paruošimas techninei apžiūrai
+Kiekvienai paslaugai pateik aiškų aprašymą, originalią iliustraciją ar tinkamą nuotrauką ir mygtuką „Teirautis“. Paspaudus atidaryk užklausos formą su pasirinkta paslauga.
+Sukurk filtrus „Visos“, „Techninė priežiūra“, „Remontas“, „Diagnostika“. Kainas rodyk tik iš savininko patvirtinto kainoraščio. Jei kainos nėra, rašyk „Kaina derinama įvertinus automobilį“.
+Techninės ekspertizės pažymų išdavimą pristatyk tik savininkui patvirtinus aktualią paslaugą ir jos sąlygas. Nekurk teisinių pažadų.
+
+5. KITOS PASLAUGOS
+Sukurk atskirus aiškius blokus
+- Autodalių parduotuvė. Kontaktas +370 618 18060, parduotuve@aljuva.lt. Leisk pateikti užklausą dėl dalies pagal automobilio markę, modelį ir metus. Nekurk fiktyvių likučių ar kainų.
+- Automobilių nuoma. Kontaktas +370 612 96446, regina@aljuva.lt. Pateik nuomos užklausos formą su pageidaujamomis datomis. Rodyk tik savininko patvirtintus automobilius ir kainas. Kol jų nėra, rodyk užklausą ir nuorodą į esamą nuomos puslapį.
+- Techninė pagalba kelyje. Kontaktas +370 614 66400. Ryškus skambučio mygtukas, trumpas paaiškinimas kokią informaciją pateikti apie vietą ir problemą. Nesiųsk vietos duomenų automatiškai.
+- Automobilių saugojimas. Pristatyk kaip atskirą užklausos kategoriją, sąlygas suderinus su savininku.
+Kiekvienas blokas turi savo aiškų veiksmą ir tinkamą kontaktą. Prieš viešinimą paslaugų apimtį patvirtink su savininku.
+
+6. TIKRAS INTERAKTYVUS 3D AUTOMOBILIS
+Naudok Three.js arba @react-three/fiber. Sukurk originalų neutralų 3D automobilio modelį iš geometrijų arba vietinį teisėtai naudojamą GLB failą. Venk svetimų gamintojų logotipų.
+Parodyk automobilį ant apšviestos platformos. Naudok perspektyvinę kamerą, metalines medžiagas, subtilius šešėlius. Leisk sukti pele ir pirštu, ribotai priartinti, atkurti vaizdą.
+Diagnostikos skiltyje pridėk pasirinkimus „Važiuoklė“, „Stabdžiai“, „Variklis“, „Ratai“. Pasirinkus paryškink atitinkamą tikrą 3D komponentą. Jei bendro modelio dalys neskaidomos, naudok atskirus originalius 3D modelius ir perjunk sceną.
+Pridėk „Išskleisti“ ir „Surinkti“ animaciją pasirinktai detalei. Trumpai paaiškink jos paskirtį. Tai edukacinė vizualizacija, ji nediagnozuoja automobilio.
+3D įkelk dinamiškai. Jei WebGL nepalaikomas, parodyk statinę iliustraciją ir palik veikiančius paslaugų pasirinkimus. Gerbk prefers-reduced-motion, ribok grafikos raišką mobiliuosiuose ir sustabdyk animaciją, kai scena nematoma.
+
+7. INTERAKTYVUS PASLAUGOS PASIRINKIMAS
+Sukurk bloką „Kokia problema iškilo?“ su pasirinkimais „Bildesys važiuojant“, „Stabdant vibruoja“, „Neveikia kondicionierius“, „Užsidegė įspėjimo lemputė“, „Reikia keisti alyvą“.
+Pasirinkus pateik bendrą informaciją, kokią patikrą verta aptarti, ir perduok pasirinkimą į užklausos formą. Neskelbk galutinės diagnozės iš vieno simptomo. Jei automobilį vairuoti nesaugu, patark sustoti saugioje vietoje ir kreiptis pagalbos.
+
+8. REGISTRACIJA IR UŽKLAUSOS
+Sukurk prieinamą modalinę formą. Laukai – vardas, telefono numeris arba el. paštas, automobilio markė ir modelis, paslaugos pasirinkimas, pageidaujama diena, neprivalomas aprašymas.
+Leisk pasirinkti užklausos tipą „Remontas“, „Autodalys“, „Nuoma“, „Saugojimas“. Pasirinkus pakeisk laukus ir gavėjo el. paštą pagal skyrių. Pagalbai kelyje pirmiausia rodyk tiesioginį skambutį.
+Patikrink privalomus laukus. Jei nėra serverio, suformuok mailto laišką į atitinkamą skyriaus adresą. Leisk peržiūrėti ir nukopijuoti tekstą. Aiškiai nurodyk, kad klientas turi išsiųsti laišką savo pašto programoje ir laiką turi patvirtinti įmonė.
+Nerodyk tariamos sėkmės žinutės, jei išsiuntimo negali patikrinti. Nekurk fiktyvių laisvų laikų. Asmens duomenų nesaugok localStorage. Modale palaikyk Escape, klaviatūros fokusą ir grąžink jį į atidariusį mygtuką.
+
+9. APIE ĮMONĘ IR GALERIJA
+Sukurk profesionalų pristatymą apie automobilių aptarnavimą ir susijusias paslaugas. Esama svetainė mini veiklos pradžią 1991 m. Šį faktą naudok viešai tik savininkui patvirtinus.
+Vizito eiga – „Susisiekite“, „Aptarkime automobilį“, „Suderinkime darbus“.
+Galerijoje naudok teisėtai demonstracijai tinkamas dirbtuvių ir automobilių nuotraukas. Iliustracinių vaizdų nepriskirk tikram autoservisui. Numatyki vietą savininko nuotraukoms. Nuotraukų didinimas su rodyklėmis ir Escape.
+Atsiliepimams naudok tik patvirtintus tekstus ir įvertinimus. Nekurk išgalvotų citatų, klientų logotipų ar darbo statistikos.
+
+10. DUK IR KONTAKTAI
+DUK klausimai – kaip registruotis remontui, nuo ko priklauso kaina ir trukmė, kaip teirautis dėl dalių, kaip rezervuoti nuomą, kaip susisiekti su pagalba kelyje.
+Kontaktų skiltyje rodyk adresą Kauno g. 49A, Ukmergė, darbo laiką ir atskirus skyrių kontaktus. Naudok veikiančias tel, mailto ir Google Maps maršruto nuorodas. Nenaudok išgalvotų koordinačių.
+Poraštėje pakartok kontaktus ir rekvizitus. Pateik privatumo informaciją pagal realias funkcijas.
+
+11. MOBILIOJI VERSIJA IR PRIEINAMUMAS
+Patikrink 360, 390, 768 ir 1440 px pločius. Venk horizontalaus slinkimo. Mobiliajame ekrane naudok veikiančią navigaciją ir fiksuotą juostą „Skambinti“ bei „Registruotis“, neuždengiančią turinio.
+Naudok semantinį HTML, vieną H1, nuoseklias antraštes, alt tekstus, matomą klaviatūros fokusą ir pakankamą kontrastą. Visi mygtukai turi atlikti aiškų veiksmą.
+Nuotraukas žemiau pirmojo ekrano įkelk atidėtai. Gerbk sumažinto judesio nustatymus.
+
+12. SEO IR ANALITIKA
+Sukurk lietuvišką title ir meta description apie autoservisą Ukmergėje. Naudok lang=lt, favicon ir Open Graph metaduomenis. Canonical URL įrašyk tik žinant galutinį domeną.
+LocalBusiness arba AutoRepair struktūriniams duomenims naudok tik patvirtintus faktus. Nekurk netikrų atsiliepimų ar AggregateRating. Demonstracinei versijai numatyk noindex, kurį galima pašalinti patvirtinus galutinį domeną.
+Paruošk pasirenkamą Google Analytics 4 integraciją per VITE_GA_MEASUREMENT_ID. Kol nėra ID ir reikiamo sutikimo, analitikos scenarijaus neįkelk. Numatyki sutikimo keitimą.
+Įvykiai – skambučio paspaudimas, paslaugos pasirinkimas, užklausos atidarymas. Nesiųsk asmens duomenų ar gedimo aprašymo į Analytics.
+README aprašyk, kaip savininkui suteikti GA4 prieigą ir patvirtinti domeną Google Search Console. Nežadėk konkrečių Google pozicijų.
+
+13. TECHNINIAI FAILAI
+Naudok React, TypeScript, Vite ir npm. Sukurk index.html, src/main.tsx, src/App.tsx, CSS, komponentus, src/data/businessData.ts, public/favicon.svg, package.json, package-lock.json, vite.config.ts, tsconfig.json, .gitignore, wrangler.jsonc ir README.md.
+Komponentai – Header, Hero, ServicesSection, VehicleScene, AssistanceSection, PartsSection, RentalSection, BookingModal, FAQ, ContactSection ir Footer.
+package.json turi turėti dev, build ir preview komandas. Suderink priklausomybes ir sugeneruok npm package-lock.json. Nepridėk bun.lock ar bun.lockb.
+Į .gitignore įtrauk node_modules, dist, .env, .env.local ir .wrangler. Slaptų raktų į naršyklės kodą nedėk.
+
+14. CLOUDFLARE WORKERS
+Paruošk statinį Vite projektą Cloudflare Workers Assets publikavimui. Projekto šaknyje sukurk wrangler.jsonc
+{
+  "name": "aljuva-website",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
+Įtrauk wrangler į devDependencies. Cloudflare Builds nustatymai
+Build command – npm run build
+Deploy command – npx wrangler deploy
+Root directory – /
+Build turi sukurti dist/index.html prieš deploy. Į GitHub nekelk node_modules ar dist. README aprašyk vietinį paleidimą ir Cloudflare nustatymus.
+Esamos aljuva.lt svetainės domeno ar DNS nekeisk. Demonstracija bus publikuojama atskiru workers.dev adresu, kol savininkas patvirtins migraciją.
+
+15. GALUTINIS PATIKRINIMAS
+Paleisk npm install ir npm run build, jei aplinka leidžia. Ištaisyk klaidas. Patikrink index.html įėjimo failą, importų raidžių dydį, nuotraukų kelius ir favicon.
+Patikrink 3D pasukimą, išskleidimą, atsarginį vaizdą, mobilųjį meniu, paslaugų filtrus, pagalbos kelyje skambutį ir užklausų gavėjus.
+Jei patikrinimo negali atlikti, aiškiai tai nurodyk. Pateik visus projekto failus. Prieš realų viešinimą savininkas turi patvirtinti kontaktus, paslaugas, darbo laiką, logotipą, nuotraukas, įvertinimą ir nuomos pasiūlymus.
+
